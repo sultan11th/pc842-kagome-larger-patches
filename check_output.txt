@@ -1,0 +1,19 @@
+# verify.py output. Python 3.12.9, standard library only, 8 processes.
+$ python3 verify.py certificates/lower.json.gz --procs 8
+certificate certificates/lower.json.gz: lower bound, p = 0.524250, s = 0.808020, 36 templates, 175370 nonzero multipliers
+471488 columns (exterior states)
+175370 rows rebuilt, all transitions agree under both rules, 18 s
+martini phase F = -1834567814941138681750000000000 / N^6 (negative), D = 6685306324767000 / N^3 > 0
+u = 0: minimum slack 7.946552e-06 (column ((0, 0, 0), (0, 1, -1), (0, 1, 0), (1, 0, -1), (1, 0, 0), (1, 1, -1)) state (0, 2, 1, 3, 4, 5))
+u = 1: minimum slack 7.946632e-06 (column ((0, 0, 0),) state (0, 1, 2))
+VERIFIED: p_c > 0.524250  (strict slack on all 471488 columns at u = 0 and u = 1, 19 s)
+
+$ python3 verify.py certificates/upper.json.gz --procs 8
+certificate certificates/upper.json.gz: upper bound, p = 0.524592, s = 0.807763, 36 templates, 175370 nonzero multipliers
+471488 columns (exterior states)
+175370 rows rebuilt, all transitions agree under both rules, 18 s
+martini phase F = 1612561634695528982510619779072 / N^6 (positive), D = 6866513147773365 / N^3 > 0
+u = 0: minimum slack 1.482694e-06 (column ((1, 0, 0),) state (0, 1, 2))
+u = 1: minimum slack 1.482694e-06 (column ((1, 0, 0),) state (0, 1, 2))
+VERIFIED: p_c < 0.524592  (strict slack on all 471488 columns at u = 0 and u = 1, 19 s)
+

@@ -1,0 +1,5 @@
+dropped 0 empty columns
+built 36 templates, 471488 columns, 175370 rows, 12s
+multipliers from results/ipm/all6_upper_0.524592.npy
+exact minimum slack u=0: 1.482694e-06  u=1: 1.482694e-06  F*N^6: 1612561634695528982510619779072  D*N^3: 6866513147773365 3s
+CERTIFIED upper 0.524592 0.807763

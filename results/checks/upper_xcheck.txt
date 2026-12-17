@@ -1,0 +1,4 @@
+columns 471488 rows 175370 20s
+endpoint 0 minimum slack 1.482694e-06
+endpoint 1 minimum slack 1.482694e-06
+XCHECK OK upper 0.524592 0.807763 columns 471488 nonzero multipliers 175370
